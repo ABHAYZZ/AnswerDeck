@@ -1,8 +1,6 @@
 # AnswerDeck - RAG-Powered Semantic Chat
 
-[![Backend CI](https://github.com/04shubham7/AnswerDeck/workflows/Backend%20CI%20Pipeline/badge.svg)](https://github.com/04shubham7/AnswerDeck/actions/workflows/backend-ci.yml)
-[![Frontend CI](https://github.com/04shubham7/AnswerDeck/workflows/Frontend%20CI%20Pipeline/badge.svg)](https://github.com/04shubham7/AnswerDeck/actions/workflows/frontend-ci.yml)
-[![codecov](https://codecov.io/gh/04shubham7/AnswerDeck/branch/master/graph/badge.svg)](https://codecov.io/gh/04shubham7/AnswerDeck)
+
 
 AnswerDeck is a full-stack Retrieval-Augmented Generation (RAG) application that combines semantic search with AI-powered chat to answer questions based on document context.
 
@@ -95,7 +93,7 @@ graph TD
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/04shubham7/AnswerDeck.git
+   git clone https://github.com/ABHAYZZ/AnswerDeck.git
    cd AnswerDeck
    ```
 
@@ -381,26 +379,7 @@ curl http://localhost:8000/api/v1/health
 - Environment variables for sensitive data
 - No secrets in version control
 
-## License
 
-MIT License - See LICENSE file
-
-## Support
-
-For issues and questions:
-- 📧 Email: support@answerdeck.com
-- 🐛 [GitHub Issues](https://github.com/04shubham7/AnswerDeck/issues)
-- 📚 [Documentation](https://docs.answerdeck.com)
-
-## Roadmap
-
-- [ ] Multi-document indexing
-- [ ] User authentication
-- [ ] Chat history persistence
-- [ ] Custom embeddings models
-- [ ] Web UI improvements
-- [ ] GraphQL API
-- [ ] Kubernetes deployment
 
 ---
 
