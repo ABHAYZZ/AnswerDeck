@@ -333,9 +333,6 @@ docker run -d -p 3000:3000 \
   answerdeck-frontend
 ```
 
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ## Testing
 
