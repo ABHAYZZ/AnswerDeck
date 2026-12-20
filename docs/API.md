@@ -228,5 +228,5 @@ Future versions will maintain backward compatibility.
 ## Support
 
 For API support:
-- Check [GitHub Issues](https://github.com/04shubham7/AnswerDeck/issues)
+- Check [GitHub Issues](https://github.com/04shubham7/ABHAYZZ/issues)
 - Read [Contributing Guide](CONTRIBUTING.md)
